@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <!-- GTK adds <app path>/icons to the icon theme, so these are found by name. -->
+  <gresource prefix="/io/github/rayytor/RedsnoutEditor/icons/scalable/actions">
+    <file preprocess="xml-stripblanks" alias="redsnout-format-paint-symbolic.svg">icons/redsnout-format-paint-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-link-symbolic.svg">icons/redsnout-link-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-picture-add-symbolic.svg">icons/redsnout-picture-add-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-save-as-symbolic.svg">icons/redsnout-save-as-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-superscript-symbolic.svg">icons/redsnout-superscript-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-subscript-symbolic.svg">icons/redsnout-subscript-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-picture-remove-symbolic.svg">icons/redsnout-picture-remove-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-picture-front-symbolic.svg">icons/redsnout-picture-front-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-picture-text-below-symbolic.svg">icons/redsnout-picture-text-below-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-picture-text-around-symbolic.svg">icons/redsnout-picture-text-around-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-object-left-symbolic.svg">icons/redsnout-object-left-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-object-right-symbolic.svg">icons/redsnout-object-right-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-object-center-symbolic.svg">icons/redsnout-object-center-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-object-top-symbolic.svg">icons/redsnout-object-top-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-object-bottom-symbolic.svg">icons/redsnout-object-bottom-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-object-middle-symbolic.svg">icons/redsnout-object-middle-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-page-across-symbolic.svg">icons/redsnout-page-across-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-page-down-symbolic.svg">icons/redsnout-page-down-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-spread-across-symbolic.svg">icons/redsnout-spread-across-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-spread-down-symbolic.svg">icons/redsnout-spread-down-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-same-width-symbolic.svg">icons/redsnout-same-width-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-same-height-symbolic.svg">icons/redsnout-same-height-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-select-objects-symbolic.svg">icons/redsnout-select-objects-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-text-color-symbolic.svg">icons/redsnout-text-color-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-line-spacing-symbolic.svg">icons/redsnout-line-spacing-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-match-case-symbolic.svg">icons/redsnout-match-case-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-whole-word-symbolic.svg">icons/redsnout-whole-word-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-replace-symbolic.svg">icons/redsnout-replace-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-replace-all-symbolic.svg">icons/redsnout-replace-all-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-spell-ignore-symbolic.svg">icons/redsnout-spell-ignore-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-spell-ignore-all-symbolic.svg">icons/redsnout-spell-ignore-all-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-dictionary-add-symbolic.svg">icons/redsnout-dictionary-add-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-spell-change-all-symbolic.svg">icons/redsnout-spell-change-all-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-select-documents-symbolic.svg">icons/redsnout-select-documents-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-shapes-symbolic.svg">icons/redsnout-shapes-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-shape-rect-symbolic.svg">icons/redsnout-shape-rect-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-shape-ellipse-symbolic.svg">icons/redsnout-shape-ellipse-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-shape-line-symbolic.svg">icons/redsnout-shape-line-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-shape-fill-symbolic.svg">icons/redsnout-shape-fill-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="redsnout-line-width-symbolic.svg">icons/redsnout-line-width-symbolic.svg</file>
+  </gresource>
+  <!-- The app's own icon, found by its app ID (About dialog). -->
+  <gresource prefix="/io/github/rayytor/RedsnoutEditor/icons/scalable/apps">
+    <file preprocess="xml-stripblanks">io.github.rayytor.RedsnoutEditor.svg</file>
+  </gresource>
+</gresources>

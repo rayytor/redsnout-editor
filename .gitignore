@@ -1,0 +1,13 @@
+# Rust build output
+/target/
+
+# Editor and system files
+*.swp
+*~
+.DS_Store
+.vscode/
+.idea/
+
+# Scratch output from checking PDFs
+/tmp/
+*.orig

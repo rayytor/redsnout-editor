@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg height="16px" viewBox="0 0 16 16" width="16px" xmlns="http://www.w3.org/2000/svg">
+    <rect x="1" y="1" width="14" height="2" fill="#2e3436" opacity="0.35"/>
+    <rect x="1" y="5" width="3" height="2" fill="#2e3436" opacity="0.35"/>
+    <rect x="12" y="5" width="3" height="2" fill="#2e3436" opacity="0.35"/>
+    <rect x="1" y="9" width="3" height="2" fill="#2e3436" opacity="0.35"/>
+    <rect x="12" y="9" width="3" height="2" fill="#2e3436" opacity="0.35"/>
+    <rect x="1" y="13" width="14" height="2" fill="#2e3436" opacity="0.35"/>
+    <path d="M 5.714 4 H 10.286 A 1.714 1.714 0 0 1 12 5.714 V 10.286 A 1.714 1.714 0 0 1 10.286 12 H 5.714 A 1.714 1.714 0 0 1 4 10.286 V 5.714 A 1.714 1.714 0 0 1 5.714 4 Z M 5.714 5.143 A 0.571 0.571 0 0 0 5.143 5.714 V 10.286 A 0.571 0.571 0 0 0 5.714 10.857 H 10.286 A 0.571 0.571 0 0 0 10.857 10.286 V 5.714 A 0.571 0.571 0 0 0 10.286 5.143 Z" fill="#2e3436" fill-rule="evenodd"/>
+    <path d="M 6.857 6.286 A 0.571 0.571 0 0 0 6.857 7.429 A 0.571 0.571 0 0 0 6.857 6.286 Z" fill="#2e3436"/>
+    <path d="M 8.857 8 L 7.714 9.143 L 6.857 8.571 L 5.714 9.714 V 10 A 0.286 0.286 0 0 0 6 10.286 H 10 A 0.286 0.286 0 0 0 10.286 10 V 9.429 Z" fill="#2e3436"/>
+</svg>

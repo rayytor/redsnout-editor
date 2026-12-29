@@ -1,0 +1,51 @@
+[package]
+name = "redsnout-editor"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[dependencies]
+gtk = { package = "gtk4", version = "0.11.5", features = ["v4_22"] }
+adw = { package = "libadwaita", version = "0.9.2", features = ["v1_9"] }
+pdfcraft-engine = { git = "https://github.com/rayytor/pdfcraft", tag = "v0.21.1-dokuman.101" }
+pdfcraft-render = { git = "https://github.com/rayytor/pdfcraft", tag = "v0.21.1-dokuman.101" }
+
+# Trial of the new-document editor (`examples/new_document.rs`): the parts of WordCraft that hold a
+# document, lay it out and draw it. For test programs only; Redsnout Editor itself is built
+# without them.
+[dev-dependencies]
+wordcraft-doc = { git = "https://github.com/rayytor/wordcraft", tag = "v0.21.0-dokuman.2" }
+wordcraft-layout = { git = "https://github.com/rayytor/wordcraft", tag = "v0.21.0-dokuman.2" }
+wordcraft-render = { git = "https://github.com/rayytor/wordcraft", tag = "v0.21.0-dokuman.2" }
+# Reads formatted text from the clipboard (HTML): the reader WordCraft itself uses, at the same
+# commit, and the JSON through which its result becomes a WordCraft document.
+craft-html = { git = "https://github.com/storytold/craft-libs", rev = "21804e1e7e523b7d17d6ad6b80d401eee3e14320", features = ["flow"] }
+serde_json = "1"
+
+# PdfCraft builds against its own fixed copies of these libraries (its `vendor/` folder).
+# Cargo applies such replacements only from the top-level project, so they are repeated
+# here, taken from the same tag.
+[patch.crates-io]
+hayro-interpret = { git = "https://github.com/rayytor/pdfcraft", tag = "v0.21.1-dokuman.101" }
+hayro = { git = "https://github.com/rayytor/pdfcraft", tag = "v0.21.1-dokuman.101" }
+hayro-syntax = { git = "https://github.com/rayytor/pdfcraft", tag = "v0.21.1-dokuman.101" }
+hayro-cmap = { git = "https://github.com/rayytor/pdfcraft", tag = "v0.21.1-dokuman.101" }
+hayro-postscript = { git = "https://github.com/rayytor/pdfcraft", tag = "v0.21.1-dokuman.101" }
+hayro-jbig2 = { git = "https://github.com/rayytor/pdfcraft", tag = "v0.21.1-dokuman.101" }
+lopdf = { git = "https://github.com/rayytor/pdfcraft", tag = "v0.21.1-dokuman.101" }
+vello_common = { git = "https://github.com/rayytor/pdfcraft", tag = "v0.21.1-dokuman.101" }
+vello_cpu = { git = "https://github.com/rayytor/pdfcraft", tag = "v0.21.1-dokuman.101" }
+
+# The PDF engine is far too slow to draw pages without optimisation, so the libraries are
+# optimised even in debug builds; Redsnout Editor's own code stays quick to compile.
+[profile.dev.package."*"]
+opt-level = 3
+
+# Redsnout Editor's own code is optimised in debug builds too: its loops over a file's bytes and a
+# page's pixels (the password check on a 151 MB book took over a second without this).
+[profile.dev]
+opt-level = 2
+# Only file and line numbers for crash reports, not the full data for a debugger: a build of
+# Redsnout Editor was 1 GB with it, and a whole set of libraries is kept for every engine version.
+debug = "line-tables-only"

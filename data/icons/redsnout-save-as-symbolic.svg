@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Save As: a page (the shape of GNOME's document icons, with its folded corner) and the
+     down arrow of GNOME's save icon inside it, so that it does not look like Save, which
+     is the arrow onto a line. -->
+<svg height="16px" viewBox="0 0 16 16" width="16px" xmlns="http://www.w3.org/2000/svg">
+    <path d="M 4 0 H 9.586 L 15 5.414 V 13 A 3 3 0 0 1 12 16 H 4 A 3 3 0 0 1 1 13 V 3 A 3 3 0 0 1 4 0 Z M 4 2 A 1 1 0 0 0 3 3 V 13 A 1 1 0 0 0 4 14 H 12 A 1 1 0 0 0 13 13 V 6.243 L 8.757 2 Z" fill="#2e3436" fill-rule="evenodd"/>
+    <path d="M 7 5 A 1 1 0 0 1 9 5 V 9.586 L 9.793 8.793 A 1 1 0 0 1 11.207 10.207 L 8.707 12.707 A 1 1 0 0 1 7.293 12.707 L 4.793 10.207 A 1 1 0 0 1 6.207 8.793 L 7 9.586 Z" fill="#2e3436"/>
+</svg>
